@@ -1,0 +1,15 @@
+﻿@model List<Comic>
+
+<div class="container">
+    <h2>Lista de Comics</h2>
+    <div class="row">
+        @foreach (Comic comic in Model)
+        {
+            <div class="col-4 p-3 rounded-2 bg-secondary mt-4 mb-4 me-2">
+                <img class="img-fluid w-25" src="@comic.ImagenUrl" />
+                <h5>@comic.Nombre</h5>
+                <a asp-controller="Home" asp-action="Details" asp-route-idcomic="@comic.IdComic" class="btn btn-primary">Detalles</a>
+            </div>
+        }
+    </div>
+</div>

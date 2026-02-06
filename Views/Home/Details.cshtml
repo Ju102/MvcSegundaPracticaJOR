@@ -1,0 +1,13 @@
+﻿@model Comic
+
+<div class="container">
+    <h2>Detalles</h2>
+
+    <div class="w-75 rounded-2 bg-primary-subtle">
+        <img class="w-25" src = "@Model.ImagenUrl" />
+        <h5>@Model.Nombre</h5>
+        <p>@Model.Descripcion</p>
+        <p>ID: @Model.IdComic</p>
+    </div>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Volver</a>
+</div>
